@@ -40,6 +40,7 @@ cd Soil-Rover
 1. In `code/soil_rover/`, copy `secrets.h.example` and name the copy `secrets.h`.
 2. Open `secrets.h` and set your own Wi-Fi password (at least 8 characters).
 3. Follow the [upload steps](code/README.md) to flash the ESP32.
+   
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how the team works together.
 
 ## Team
