@@ -22,3 +22,35 @@ Join the rover's Wi-Fi and open http://192.168.4.1 (the address is also printed 
 | `WET_VALUE` | 1290 | Raw reading in wet soil |
 | `MOISTURE_THRESHOLD` | 25 | Water below this percentage |
 | `WATER_LEVEL_THRESHOLD` | 1000 | A value between the empty and full readings |
+
+## System overview
+
+| Unit | Parts | Job |
+| --- | --- | --- |
+| Sensing | Soil moisture, water level and HC-SR04 sensors | Reads soil, tank and obstacles |
+| Control | ESP32 | Processes readings and runs the dashboard |
+| Movement | L298N and four geared motors | Drives the rover forward |
+| Watering | Relay and 5V pump | Waters dry soil |
+| Probe | SG90 servo | Lowers and raises the moisture sensor |
+
+## Applications
+
+Small farm plots, greenhouses, home gardens, nurseries and research prototypes.
+
+## Limitations
+
+- Battery life and tank size limit running time
+- Moisture readings vary with soil type, so calibration is needed
+- Uneven or muddy ground can be difficult
+- The electronics are not protected against rain
+- The rover only drives forward; it cannot steer around obstacles
+
+## Future scope
+
+- Turning and obstacle avoidance
+- GPS navigation
+- Data logging
+- Soil temperature, pH and nutrient sensors
+- Solar charging
+- Collecting physical soil samples
+

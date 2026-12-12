@@ -2,6 +2,12 @@
 
 An autonomous rover platform for in-field soil monitoring and data collection to support precision agriculture.
 
+![Soil Rover](docs/images/soil-rover.jpg)
+
+## Why this project
+
+Checking soil and watering by hand takes time and effort, and watering everything equally wastes water. Soil Rover moves from spot to spot, measures soil moisture and waters only where the soil is dry. It is a low-cost prototype for gardens, nurseries and small farm plots.
+
 ## Features
 
 - Drives, stops and probes the soil automatically
@@ -28,6 +34,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how the team works together.
 
 ## Team
 
-| Name | Role | GitHub |
-| --- | --- | --- |
-| _Add name_ | _Add role_ | _Add username_ |
+Fifth-semester mini project (BEC586), Electronics and Communication Engineering, S.J.M. Institute of Technology, Chitradurga (2026-2027).
+
+- Mohamed Maaz F
+- Chandramouli S
+- Amith S
+- Darshan M
