@@ -1,5 +1,7 @@
 # Soil-Rover
 
+**By Chandramouli S** and team
+
 An autonomous rover platform for in-field soil monitoring and data collection to support precision agriculture.
 
 ![Soil Rover](docs/images/soil-rover.jpg)
@@ -14,6 +16,10 @@ Checking soil and watering by hand takes time and effort, and watering everythin
 - Waters dry soil with a small pump
 - Stops for obstacles and blocks the pump when the tank is empty
 - Web dashboard served by the ESP32 over its own Wi-Fi
+
+## Dashboard
+
+<img src="docs/images/dashboard.png" alt="Soil Rover web dashboard" width="300">
 
 ## Folders
 
@@ -36,7 +42,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how the team works together.
 
 Fifth-semester mini project (BEC586), Electronics and Communication Engineering, S.J.M. Institute of Technology, Chitradurga (2026-2027).
 
-- Mohamed Maaz F
 - Chandramouli S
+- Mohamed Maaz F
 - Amith S
 - Darshan M
