@@ -1,0 +1,26 @@
+# Secrets
+.env
+secrets.h
+config_private.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Arduino / ESP32 / PlatformIO
+build/
+.pio/
+*.hex
+*.bin
+*.elf
+*.o
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
