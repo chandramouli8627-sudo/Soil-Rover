@@ -2,9 +2,12 @@
 
 An autonomous rover platform for in-field soil monitoring and data collection to support precision agriculture.
 
-## Project status
+## Features
 
-Early setup. Hardware and software choices are still to be documented.
+- Drives, stops and probes the soil automatically
+- Waters dry soil with a small pump
+- Stops for obstacles and blocks the pump when the tank is empty
+- Web dashboard served by the ESP32 over its own Wi-Fi
 
 ## Folders
 
